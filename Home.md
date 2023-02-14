@@ -22,5 +22,5 @@ technical writer.
 
 | Title | Link |
 --- | --- 
-| Getting started with Wordfast Pro | Txt2 |
+| Getting started with Wordfast Pro | [Open in word](files/Starting-a-new-project-in-WordFast-Pro.docx "Broken Link") |
 | Introduction to KeePassX | Txt2 |
