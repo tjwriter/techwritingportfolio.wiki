@@ -16,4 +16,11 @@ technical writer.
 - critical thinking
 - collaboration
 - flexibility
-- excellent written and verbal communication 
+- excellent written and verbal communication
+
+## Writing Samples
+
+| Title | Link |
+--- | --- 
+| Getting started with Wordfast Pro | Txt2 |
+| Introduction to KeePassX | Txt2 |
