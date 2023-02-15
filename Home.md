@@ -20,7 +20,7 @@ technical writer.
 
 ## Writing Samples
 
-| Title | Link |
+| Link | Description |
 --- | --- 
-| Getting started with Wordfast Pro | [Open in word](files/Starting-a-new-project-in-WordFast-Pro.docx "Broken Link") |
+| [Creating a new Wordfast project](https://github.com/tjwriter/techwritingportfolio/wiki/Creating-a-new-WordFast-project) | How to create a new project in computer-assisted translation (CAT) software WordFast Pro |
 | Introduction to KeePassX | Txt2 |
