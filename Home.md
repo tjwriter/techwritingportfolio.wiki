@@ -1,5 +1,5 @@
 # Overview
-This repository serves as a portfolio for my technical writing. 
+Hi! My name is Tom. This repository serves as a portfolio for my technical writing. 
 
 # Table of Contents
 1. [About Me](#About-me)
