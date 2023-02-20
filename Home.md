@@ -28,4 +28,4 @@ technical writer.
 --- | --- 
 | [Creating a new Wordfast project](https://github.com/tjwriter/techwritingportfolio/wiki/Creating-a-new-WordFast-project) | How to create a new project in computer-assisted translation (CAT) software WordFast Pro |
 | [Connecting Last.FM to Spotify](https://github.com/tjwriter/techwritingportfolio/wiki/Connecting-Last.FM-to-Spotify) | How to connect a Last.FM music tracking account to a Spotify account to record details of music the user listens to |
-| [Communicating product changes](https://github.com/tjwriter/techwritingportfolio/blob/bb8c39e82c510a13b3f30734ce792ad7ea0a489d/Communicating-product-changes%20INFOGRAPHIC-smaller.png) | Useful infographic on how to inform customers of product changes |
+| [Communicating product changes](https://github.com/tjwriter/techwritingportfolio/wiki/Infographic:-Communicating-product-changes) | Useful infographic on how to inform customers of product changes |
