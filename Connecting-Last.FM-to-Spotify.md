@@ -18,7 +18,8 @@ Accounts are needed on both platforms: Last.FM and Spotify.
 ## Connecting Accounts
 
 1. Go to the [Last.FM](http://www.last.fm) website and [log in](https://www.last.fm/login) to your account or [sign up](https://www.last.fm/join) to create a new account. 
-2. Head to the [settings](https://www.last.fm/settings) page by hovering over the profile icon in the top right corner of the page and then selecting **Setttings** from the dropdown menu.
+2. Head to the [settings](https://www.last.fm/settings) page by hovering over the profile icon in the top right corner of the page and then selecting **Setttings** from the dropdown menu
 3. 
+![Applications](https://github.com/tjwriter/techwritingportfolio/blob/4ce5b33ae67ab792aa9653206a804d22163f7629/Connect-lastfm-to-spotify-img1.png)
 
 # Result
