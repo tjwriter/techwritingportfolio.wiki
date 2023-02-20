@@ -17,9 +17,16 @@ Accounts are needed on both platforms: Last.FM and Spotify.
 
 ## Connecting Accounts
 
-1. Go to the [Last.FM](http://www.last.fm) website and [log in](https://www.last.fm/login) to your account or [sign up](https://www.last.fm/join) to create a new account. 
-2. Head to the [settings](https://www.last.fm/settings) page by hovering over the profile icon in the top right corner of the page and then selecting **Setttings** from the dropdown menu
-3. 
-![Applications](https://github.com/tjwriter/techwritingportfolio/blob/4ce5b33ae67ab792aa9653206a804d22163f7629/Connect-lastfm-to-spotify-img1.png)
+1. Go to the [Last.FM](http://www.last.fm) website and [log in](https://www.last.fm/login) to your account.
+2. Head to [Settings](https://www.last.fm/settings) by hovering over the circular profile icon in the top right corner of the page and then selecting **Settings** from the dropdown menu.
+3. Go to the **Applications** section and press the **Connect** button to turn on **Spotify Scrobbling**, as shown below:
+
+![Applications](https://github.com/tjwriter/techwritingportfolio/blob/a2d06893b7c2f1d5baac751cebb247bc6c19c737/Connect-lastfm-to-spotify-img1.png)
+
+4. Log into your Spotify account. You will be asked to confirm that you wish to connect your Last.FM profile to your Spotify account. Press **Agree** to complete the process.
+
+![Confirm Connection](https://github.com/tjwriter/techwritingportfolio/blob/b2bf67d6763ed900eb42b146004378a364e45883/connect-lastfm-to-spotify-confirmation.png)
 
 # Result
+
+After completing the connection, you will be returned to the Last.FM settings page. From this point onward, the details of any music track listened to through your Spotify account will be recorded to your Last.FM profile. If you wish to disconnect the two accounts in the future, simply return to the **Applications** section of the Last.FM **Settings** page and press the **Disconnect** button.
