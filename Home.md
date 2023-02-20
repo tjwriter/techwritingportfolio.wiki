@@ -1,6 +1,11 @@
 # Overview
 This repository serves as a portfolio for my technical writing. 
 
+# Table of Contents
+1. [About Me](#About-me)
+2. [Key Skills](#key-skills)
+3. [Writing Samples](#writing-samples)
+
 ## About me
 I am a highly motivated, resourceful, flexible computer science graduate with 4 years of experience in IT and software development. 
 For the last 10 years I have been running my own translation business, requiring financial management, excellent communication, leadership, 
