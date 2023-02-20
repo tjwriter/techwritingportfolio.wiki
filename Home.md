@@ -17,11 +17,10 @@ technical writer.
 - Markdown
 - GitHub
 - Confluence
-- problem solving
-- critical thinking
-- collaboration
-- flexibility
-- excellent written and verbal communication
+- Professional experience in IT support and software development
+- Critical thinking
+- Teamwork
+- Excellent written and verbal communication
 
 ## Writing Samples
 
