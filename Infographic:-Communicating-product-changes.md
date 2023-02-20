@@ -1,0 +1,1 @@
+![Communicating product changes infographic](https://github.com/tjwriter/techwritingportfolio/blob/bb8c39e82c510a13b3f30734ce792ad7ea0a489d/Communicating-product-changes%20INFOGRAPHIC-smaller.png)
