@@ -70,6 +70,6 @@ The response includes the following data in JSON format.
 | 400 | BadMeetingRequest | The input parameters did not match the server requirements |
 | 410 | ForbiddenClient | The client sending the request is not permitted to create online meetings |
 | 423 | ServiceUnavailable | The online meeting creation service is currently unavailable |
-| 500 | RequestRateExceeded | The client exceeded its request rate limit. Too many requests sent within too short a time frame. |
+| 500 | RequestRateExceeded | The client exceeded its request rate limit. Too many requests sent within too short a time frame |
 
 
