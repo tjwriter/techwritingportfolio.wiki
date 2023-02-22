@@ -12,7 +12,7 @@ Content-type: application/json
    "MeetingHostName": "string",
    "MeetingTime": "string", 
    "MeetingDuration": "integer",
-"Attendees": [ 
+   "Attendees": [ 
       { 
          "AttendeeName": "string",
          "AttendeeEmail": "string"
@@ -27,13 +27,14 @@ The request should include the following data in JSON format.
 
 | Parameter | Description | Type | Required | Notes |
 --- | --- | --- | --- | ---
-| MeetingHostName | Name of the person hosting the meeting | String | Yes | |
-| MeetingTime | Time the meeting will begin | String | Yes | Timezone: GMT. Format:  YYYY-MM-DD HH:MM:SS |
+| MeetingHostName | Name of the person hosting the meeting | string | Yes | |
+| MeetingTime | Time the meeting will begin | string | Yes | Timezone: GMT. Format:  YYYY-MM-DD HH:MM:SS |
 | MeetingDuration | Length of the meeting in minutes | integer | Yes | |
-| Attendees | Who is invited to the meeting | Array of attendee objects | No | |
-| Attendee: AttendeeName | Name of attendee | String | No | |
-| Attendee: AttendeeEmail | Email address of attendee | String | No | Attendee will automatically be invited to the meeting via the provided email address |
+| Attendees | Who is invited to the meeting | array of attendee objects | No | |
+| Attendee: AttendeeName | Name of attendee | string | No | |
+| Attendee: AttendeeEmail | Email address of attendee | string | No | Attendee will automatically be invited to the meeting via the email addresses provided |
 
+  
 
 ## Response Syntax
 
@@ -57,9 +58,9 @@ The response includes the following data in JSON format.
 
 | Parameter | Description | Type | Notes |
 --- | --- | --- | ---
-| Meeting | Meeting information, including the ID and join URL | Meeting object | |
-| Meeting: MeetingID | Unique numerical identifier for the meeting | String | Expires 30 days after the meeting ends | 
-| Meeting: JoinURL | Web link to join the online meeting | String | Expires as soon as the meeting is closed by the host | 
+| Meeting | Meeting information, including the ID and join URL | meeting object | |
+| Meeting: MeetingID | Unique numerical identifier for the meeting | string | Expires 30 days after the meeting ends | 
+| Meeting: JoinURL | Web link to join the online meeting | string | Expires as soon as the meeting is closed by the host | 
 
 
 ## Errors
