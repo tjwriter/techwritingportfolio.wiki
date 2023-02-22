@@ -19,7 +19,7 @@ Content-type: application/json
       }
    ]
 }
-```
+``` 
 
 ## Request Elements
 
@@ -33,8 +33,7 @@ The request should include the following data in JSON format.
 | Attendees | Who is invited to the meeting | array of attendee objects | No | |
 | Attendee: AttendeeName | Name of attendee | string | No | |
 | Attendee: AttendeeEmail | Email address of attendee | string | No | Attendee will automatically be invited to the meeting via the email addresses provided |
-
-  
+<br>
 
 ## Response Syntax
 
@@ -61,7 +60,7 @@ The response includes the following data in JSON format.
 | Meeting | Meeting information, including the ID and join URL | meeting object | |
 | Meeting: MeetingID | Unique numerical identifier for the meeting | string | Expires 30 days after the meeting ends | 
 | Meeting: JoinURL | Web link to join the online meeting | string | Expires as soon as the meeting is closed by the host | 
-
+<br>
 
 ## Errors
 
