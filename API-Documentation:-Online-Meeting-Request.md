@@ -31,8 +31,8 @@ The request should include the following data in JSON format.
 | MeetingTime | Time the meeting will begin | string | Yes | Timezone: GMT. Format:  YYYY-MM-DD HH:MM:SS |
 | MeetingDuration | Length of the meeting in minutes | integer | Yes | |
 | Attendees | Who is invited to the meeting | array of attendee objects | No | |
-| Attendee: AttendeeName | Name of attendee | string | No | |
-| Attendee: AttendeeEmail | Email address of attendee | string | No | Attendee will automatically be invited to the meeting via the email addresses provided |
+| AttendeeName | Name of attendee | string | No | |
+| AttendeeEmail | Email address of attendee | string | No | Attendee will automatically be invited to the meeting via the email addresses provided |
 <br>
 
 ## Response Syntax
