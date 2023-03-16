@@ -1,0 +1,43 @@
+## Fenix Pro 9 GPS Running Watch Software Update
+
+_Release date: March 16, 2023_
+
+_Version: 3.1_
+
+## Table of Contents
+1. [Overview](#overview)
+2. [New Features](#new-features)
+3. [Changes](#changes)
+4. [Bug Fixes](#bug-fixes)
+5. [Support](#support)
+
+## Overview
+
+Software version 3.1 for your Fenix Pro 9 GPS Running Watch provides a host of new watch face customisation features, improved performance, and several bug fixes
+
+## New Features
+
+- Six new customisable watch faces (see full list [here](https://github.com/tjwriter/techwritingportfolio))
+- Users can now alter the colors of watch face elements
+- GPS connection status can now be added to the watch face
+
+## Changes
+
+- 
+- 
+
+## Bug fixes
+
+- 
+- 
+
+## User Impacts
+
+- 
+- 
+- 
+
+## Support
+
+For further details on new features and changes, see the [user guide](https://github.com/tjwriter/techwritingportfolio).
+You can contact Fenix 24/7 via our customer support line at 123-456-789 or by email at tomjamieson20@gmail.com.
