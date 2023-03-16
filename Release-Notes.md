@@ -35,4 +35,4 @@ Software version 3.1 for your Fenix Pro 9 GPS Running Watch provides a host of n
 ## Support
 
 For further details on new features and changes, see the [user guide](https://github.com/tjwriter/techwritingportfolio).
-For questions, concerns, or comments, contact Fenix via our 24/7 customer support line at 123-456-789 or by email at tomjamieson20@gmail.com.
+For questions, concerns, or comments, contact Fenix via our 24/7 customer support line at 123-456-789 or by email at tomjamieson20@gmail.com. The full change history for the software is available [here](https://github.com/tjwriter/techwritingportfolio).
