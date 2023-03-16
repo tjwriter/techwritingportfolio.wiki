@@ -13,12 +13,12 @@ _Version: 3.1_
 
 ## Overview
 
-Software version 3.1 for your Fenix Pro 9 GPS Running Watch provides a host of new watch face customisation features, improved performance, and several bug fixes
+Software version 3.1 for the Fenix Pro 9 GPS Running Watch provides a host of new watch face customisation features, improved performance, and several bug fixes
 
 ## New Features
 
 - Six new customisable watch faces (see full list [here](https://github.com/tjwriter/techwritingportfolio))
-- Users can now alter the colors of watch face elements
+- Users can now alter the colors of individual watch face elements
 - GPS connection status can now be added to the watch face
 
 ## Changes
@@ -28,8 +28,8 @@ Software version 3.1 for your Fenix Pro 9 GPS Running Watch provides a host of n
 
 ## Bug fixes
 
-- 
-- 
+- Turning off GPS or losing coverage during an activity no longer suspends the activity log
+- Editing an activity date while in offline mode no longer causes activity history error 
 
 ## User Impacts
 
